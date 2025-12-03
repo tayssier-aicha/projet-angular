@@ -1,0 +1,43 @@
+form {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+  max-width: 400px;
+}
+
+input {
+  padding: 0.5rem;
+  border-radius: 5px;
+  border: 1px solid #ccc;
+}
+
+button {
+  background-color: green;
+  padding: 0.5rem;
+  border-radius: 5px;
+  border: none;
+  color: white;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+button.connexion {
+  background-color: #007bff;
+}
+
+button.connexion:hover {
+  background-color: #0069d9;
+}
+
+button.inscription {
+  background-color: #28a745;
+}
+
+button.inscription:hover {
+  background-color: #218838;
+}
+
+.message {
+  color: green;
+  font-weight: bold;
+}

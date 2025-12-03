@@ -1,0 +1,12 @@
+<h2>Mes commandes</h2>
+<div>
+  <label>Produit:</label><input [(ngModel)]="produit">
+  <label>Adresse:</label><input [(ngModel)]="adresse">
+  <label>Prix:</label><input type="number" [(ngModel)]="prix">
+  <button (click)="commander()">Commander</button>
+</div>
+<ul>
+  <li *ngFor="let c of commandes">
+    {{c.produit}} - {{c.adresse}} - {{c.prix}} DT - {{c.etat}}
+  </li>
+</ul>

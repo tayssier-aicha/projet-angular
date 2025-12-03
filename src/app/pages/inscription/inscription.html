@@ -1,0 +1,14 @@
+<h2>Inscription</h2>
+<div *ngIf="message" style="color:green">{{message}}</div>
+<form (submit)="sInscrire(); $event.preventDefault()">
+  <label>Nom:</label>
+  <input [(ngModel)]="nom" name="nom" required>
+  <label>Email:</label>
+  <input [(ngModel)]="email" name="email" required>
+  <label>Mot de passe:</label>
+  <input type="password" [(ngModel)]="mdp" name="mdp" required>
+  <label>Téléphone:</label>
+  <input [(ngModel)]="tel" name="tel" required>
+  <button type="submit">S'inscrire</button>
+</form>
+<p>Déjà inscrit? <a routerLink="/connexion">Connexion</a></p>

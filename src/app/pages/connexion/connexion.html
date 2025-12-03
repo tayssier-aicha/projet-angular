@@ -1,0 +1,10 @@
+<h2>Se connecter</h2>
+<div *ngIf="erreur" style="color:red">{{erreur}}</div>
+<form (submit)="seConnecter(); $event.preventDefault()">
+  <label>Email:</label>
+  <input [(ngModel)]="email" name="email" required>
+  <label>Mot de passe:</label>
+  <input type="password" [(ngModel)]="mdp" name="mdp" required>
+  <button type="submit">Se connecter</button>
+</form>
+<p>Pas encore inscrit? <a routerLink="/inscription">Inscription</a></p>
